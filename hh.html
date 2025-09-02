@@ -20,11 +20,11 @@
       <input type="checkbox" id="kategori b" name="kategori b" value="Perempuan" />
       <label for="Perempuan">Perempuan</label><br><br>
       <label style="text-align:right;">Kelas: </label>
-      <input type="text" required/><br><br>
+      <input type="text" id="kls" required/><br><br>
       <label>Alamat:</label>
       <textarea name="Alamat" id="Alamat" rows="1" cols="30"></textarea><br><br>
       <label>Nama Orang Tua:</label>
-      <input type="text" required/><br><br>
+      <input type="text" id="ortu" required/><br><br>
       <button type="submit">Kirim</button>
      </form>
      <!-- Form dengan ID 'formPasien' -->
@@ -43,6 +43,10 @@
       // Ambil nilai dari semua input
       const aku = document.getElementById("saya").value;
       const date = document.getElementById("Tgl, Bulan, Thn lahir").value;
+      const checkbox = document.getElementById("kategori a").value;
+      const kelas = document.getElementById("kls").value;
+      const alamat = document.getElementById("Alamat").value;
+      const ortu = document.getElementById("ortu").value;
 
       // Tampilkan data dalam elemen hasil
       hasil.style.display = "block"; // Tampilkan elemen yang awalnya disembunyikan
@@ -50,6 +54,10 @@
         <h2><center>DATA PRIBADI</h2>
         <center><p><b>Nama Lengkap :</b> ${aku}</center></p>
         <center><p><b>Tgl, Bulan, Thn lahir :</b> ${date}</center></p>
+        <center><p><b>Jenis Kelamin :</b> ${checkbox}</center></p>
+        <center><p><b>Kelas :</b> ${kelas}</center></p>
+        <center><p><b>Alamat :</b> ${alamat}</center></p>
+        <center><p><b>Nama Orang Tua :</b> ${ortu}</center></p>
       `;
     });
   </script>
