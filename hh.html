@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-transform: uppercase; text-align:center;">
+      Formulir Pendaftaran <!-- Judul utama formulir -->
+    </h1>
+    <form id="Kucing" style="text-align: left;">
+      <label>Nama Lengkap:</label>
+      <input type="text" id="saya" required><br><br>
+      <label>Tgl, Bulan, Thn lahir:</label>
+      <input type="Date" name="Tgl, Bulan, Thn lahir" id="Tgl, Bulan, Thn lahir" required/><br><br>
+      <label>Jenis Kelamin:</label>
+      <input type="checkbox" id="kategori a" name="kategori a" value="Laki-Laki"/>
+      <label for="Laki-Laki">Laki-Laki</label>
+      <input type="checkbox" id="kategori b" name="kategori b" value="Perempuan" />
+      <label for="Perempuan">Perempuan</label><br><br>
+      <label style="text-align:right;">Kelas: </label>
+      <input type="text" required/><br><br>
+      <label>Alamat:</label>
+      <textarea name="Alamat" id="Alamat" rows="1" cols="30"></textarea><br><br>
+      <label>Nama Orang Tua:</label>
+      <input type="text" required/><br><br>
+      <button type="submit">Kirim</button>
+     </form>
+     <!-- Form dengan ID 'formPasien' -->
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div> <!-- Container untuk menampilkan hasil input -->
+
+  <!-- ==================== Script JavaScript ==================== -->
+  <script>
+    const form = document.getElementById("Kucing"); // Ambil elemen form
+    const hasil = document.getElementById("gatau"); // Ambil elemen hasil
+
+    form.addEventListener("submit", function(dahtau) {
+      dahtau.preventDefault(); // Mencegah halaman reload saat form disubmit
+
+      // Ambil nilai dari semua input
+      const aku = document.getElementById("saya").value;
+      const date = document.getElementById("Tgl, Bulan, Thn lahir").value;
+
+      // Tampilkan data dalam elemen hasil
+      hasil.style.display = "block"; // Tampilkan elemen yang awalnya disembunyikan
+      hasil.innerHTML = `
+        <h2><center>DATA PRIBADI</h2>
+        <center><p><b>Nama Lengkap :</b> ${aku}</center></p>
+        <center><p><b>Tgl, Bulan, Thn lahir :</b> ${date}</center></p>
+      `;
+    });
+  </script>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <h1 style="text-transform: uppercase; text-align:center;">
+    Kontak
+    <p>Whatsapp :123456789</p>
+    <p>Instagram : @sahroni</p>
+    </h1>
+</body>
+</html>
